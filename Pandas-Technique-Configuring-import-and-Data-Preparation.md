@@ -79,7 +79,11 @@ A_df.dropna()
 
 ### Changing the column type
 ```
-A_df["評価"] = A_df["評価"].astype(float)
+A_df["Floatnum"] = A_df["Floatnum"].astype(float)
+```
+* Changing into datetime need a little creation.
+```
+A_df["datetime"].apply(pd.to_datetime)
 ```
 
 ### Concatenate cell across the columns
