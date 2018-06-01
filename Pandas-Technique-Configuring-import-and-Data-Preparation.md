@@ -25,6 +25,13 @@ A_df = pd.read_csv('Directory/A.(csv|txt)', engine="python")
 ```
 A_df = pd.read_excel("A.xlsx",dtype={"ID":'str',"Code":'int'},encoding="cp932")
 ```
+* For instant check of imported DataFram try below
+```
+A_df.shape
+A_df.head()
+A_df.describe()
+```
+
 
 * When it is taking too long you may want to record the time
 ```
@@ -75,6 +82,7 @@ A_df.replace({"評価": replace_dictionary})
 ### Droping NaN row
 ```
 A_df.dropna()
+A_df[A_df["na_contain"].notna()]
 ```
 
 ### Changing the column type
