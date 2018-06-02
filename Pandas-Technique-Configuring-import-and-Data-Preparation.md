@@ -84,6 +84,10 @@ A_df.replace({"評価": replace_dictionary})
 A_df.dropna()
 A_df[A_df["na_contain"].notna()]
 ```
+### When you want to validate time dependent data.Try using `shift(-1)` to compare with one above row.
+```
+A_df[(A_df["column"] > A_df.shift(-1)["column"])
+```
 
 ### Changing the column type
 ```
