@@ -8,7 +8,8 @@ A_grouped = A_df.groupby('ID', as_index=False)
 * len(A_grouped): show the number of grouped records  
 ```
 A_grouped.size()
-A_grouped.size().to_dict() 
+Agroup_dict = A_grouped.size().to_dict() 
+sorted(groupA_dict.items(), key=lambda t: t[1], reverse=True)
 len(A_grouped)
 ```
 
